@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Title</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
+        integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+</head>
+
+<body class="mt-3  w-50 mx-auto lead" style="position: relative; background-color: bisque;">
+
+    <nav class="navbar navbar-light bg-light" id="navbar-example">
+        <a href="#" class="navbar-brand">ScrollSpy</a>
+        <ul class="nav nav-pills">
+            <li class="nav-item">
+                <a href="#target0" class="nav-link">data-target</a>
+            </li>
+            <li class="nav-item">
+                <a href="#method" class="nav-link">data-method</a>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true"
+                    aria-expanded="false">data-offset</a>
+                <div class="dropdown-menu">
+                    <a href="" class="dropdown-item" id="#one">One</a>
+                    <a href="" class="dropdown-item" id="#two">two</a>
+                    <div role="separator" class="dropdown-divider"></div>
+                    <a href="" class="dropdown-item" id="#three">three</a>
+                </div>
+            </li>
+        </ul>
+    </nav>
+
+    <div data-spy="scroll" data-target="#navbar-example" data-offset="0">
+        <h4 id="target0">Target</h4>
+        <p>Specifies element to apply Scrollspy plugin.
+            <br>
+            type :string <br>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia neque nulla magni eos optio iure excepturi
+            blanditiis accusamus tempore, nam nemo tempora sunt, voluptatum explicabo incidunt. Totam facere hic, saepe
+            consequuntur quas illum in vero esse quia odio! Dolorem, suscipit?
+        </p><br>
+        <h4 id="method">Method</h4>
+        <p>Finds which section the spied element is in. auto will choose the best method to get scroll coordinates.
+            offset will use jQuery offset method to get scroll coordinates. position will use jQuery position method to
+            get scroll coordinates.
+            <br>
+            type :string <br>
+            default: auto <br>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia neque nulla magni eos optio iure excepturi
+            blanditiis accusamus tempore, nam nemo tempora sunt, voluptatum explicabo incidunt. Totam facere hic, saepe
+            consequuntur quas illum in vero esse quia odio! Dolorem, suscipit?
+        </p><br>
+        <h4 id="one">one</h4>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Rem, aperiam. Lorem, ipsum dolor sit amet
+            consectetur adipisicing elit. Veniam consequuntur voluptatum fugit iure laudantium nihil dignissimos
+            inventore amet temporibus ullam delectus atque officia, sed nesciunt aliquid sunt molestiae. Itaque,
+            placeat! Lorem ipsum dolor sit amet consectetur adipisicing elit. Quos iure temporibus, tempora quo autem
+            error veritatis saepe quod, doloribus obcaecati magni esse. Facilis voluptas porro quidem hic natus iusto?
+            Nulla tempora magnam blanditiis laborum, dolore impedit exercitationem vitae, repudiandae pariatur fugit a
+            delectus. Nulla rerum adipisci porro hic maxime ex!</p><br>
+        <h4 id="two">two</h4>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Rem, aperiam. Lorem ipsum dolor sit amet
+            consectetur adipisicing elit. Dicta qui mollitia debitis aperiam! Deserunt asperiores enim modi, impedit
+            iusto natus, est quaerat voluptatem magnam nostrum error vel debitis eaque neque? Lorem ipsum dolor sit,
+            amet consectetur adipisicing elit. Fugit aperiam, odio porro sequi vitae obcaecati consectetur neque sit?
+            Consequuntur doloribus ullam cum, sequi et iusto tempora officia, ipsum nihil possimus similique delectus
+            nesciunt vero totam voluptatum aspernatur quo minus perspiciatis eius quis cumque magnam tenetur. Illum
+            possimus ullam ducimus autem!</p><br>
+        <h4 id="three">Three</h4>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Rem, aperiam. Lorem ipsum dolor sit amet
+            consectetur adipisicing elit. Aliquam possimus debitis non corporis tempore placeat quo, obcaecati ut itaque
+            hic alias provident nulla, assumenda sit in culpa quae eveniet consequuntur. Lorem, ipsum dolor sit amet
+            consectetur adipisicing elit. Inventore ut deleniti doloribus magnam rerum eum obcaecati iusto recusandae.
+            Fugit, dolorem repellendus? Praesentium sit consectetur aut officiis quos. Quos reprehenderit nihil
+            repellat! In eveniet at sit labore quibusdam iste quo. Corporis similique odio dolorem earum itaque eveniet
+            ratione ad sed beatae.</p><br>
+
+    </div>
+
+
+    <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
+        integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
+        crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"
+        integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1"
+        crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"
+        integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

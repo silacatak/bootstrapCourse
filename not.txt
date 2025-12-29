@@ -1,0 +1,217 @@
+Bootstrap color:
+primary: mavi
+secondary: gri
+success : yeşil
+warning: sarı
+danger: kırmızı
+dark: koyu
+white: beyaz
+info : #17a2b8!important(turkuaz)
+light bg : dark
+
+bootstrap button
+btn
+btn-primary
+btn-outline-succsess
+btn-sm
+sm>md>lg>xl
+
+padding:
+0-1-2-3-4-5
+p
+pr
+pl
+pt
+pb
+px
+py
+
+margin
+0-1-2-3-4-5
+m
+mr
+ml
+mt
+mb
+mx
+my (my-5 denildiğinde y ekseni yönünde 5px lik margin uygula) 
+
+bootstrap display
+d-inline
+d-block
+d-inline-block
+d-none -> yer kaplamadan kaybeder
+insivible -> yer kaplayarak kaybeder
+
+
+bootstrap border
+border
+border-top
+border-right
+border-left
+border-bottom
+
+
+ border-0
+border-bottom-0
+border-top-0
+border-right-0
+border-left-0
+
+
+bootstrap rounded
+rounded 
+rounded-bottom
+rounded-top
+
+
+bootstrap width/height
+h-25
+h-50
+h-75
+h-100
+
+bootstrap grid
+row
+col
+
+col-2 col-10 ->12 eş parça
+col-5 col otomatik tamamlama
+mr-auto ml-auto ->hizalamak
+order-3 order-2 order-1 -> sıralama
+
+
+bootstrap table
+table-responsive
+table
+table-sm
+table-bordered
+table-striped
+table-dark
+table-hover
+
+
+
+bootstrap float 
+clearfix
+float-left
+float-right
+
+
+bootstrap pictures
+rounded 
+rounded-circle
+img-thumbnail
+img-fluid
+
+resim ortalamak için <img src="" class=" w-75 d-block mx-auto">
+
+bootstrap card
+card
+card-header
+card-body
+card-title
+card-text
+card-link
+card-footer
+
+bootstrap card-img:
+card
+card-img-top
+card-img-overlay
+card-title
+card-text
+card-link
+
+
+data-dismiss : bilgi-reddet
+
+
+alert data ;
+alert
+alert-primary (arka plan)
+alert-link (linke yönelim)
+alert-dismissible fade show (örnk hata olduğunu zaman ekrana gelir)
+close
+
+data-dismiss : "alert"
+&times;  : "x" çarpı işareti verir
+
+Bootstrap List
+list-unstyled
+list-inline
+list-inline-item
+list-group
+list-group-item
+list-group-item-action
+active
+disabled
+list-group-item
+
+
+bootstrap form
+form-group
+form-control
+form-text
+custom-control
+custom-checkbox
+custom-control-input
+
+
+bootstrap dropdown;
+dropdown
+dropdown-toggle
+data-toggle ="dropdown
+"
+
+dropdown-menu
+dropdown-item 
+dropdown-divider
+dropdown-header
+dropdown-dropleft
+
+active
+disabled
+
+
+tooltip;
+data-toggle: "tooltip"
+title="içerikler"
+data-html="true"
+data-placement="top"
+data-placement="right" //bottom,left
+
+
+modal;
+modal-dialog
+modal-header
+modal-title
+modal-body
+modal-footer
+
+data-toggle="modal" (aktif etmek)
+data-target="#id_git" (id ilişkilendirmek)
+fade
+
+close
+data-dismiss="modal"
+
+
+
+bootstrap scroll-spy : ilgili  div'e geldiğinde ilgili link aktif olmasıdır
+
+data-spy="scroll"
+data-target="#list"
+data-offset="20"
+
+
+
+bootstrap collapse
+data-toggle="collapse"
+data-target="#id"
+
+
+bootstrap breadcrumb 
+-breadcrumb 
+-breadcrumb-item
+-active
